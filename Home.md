@@ -1,4 +1,4 @@
-# How to use
+# How to use (with mir100)
 
 #### 1) Install 
 - cd into workspace (i.e. catkin_ws):
