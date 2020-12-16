@@ -2,7 +2,7 @@
 
 #### 1) Install 
 - cd into workspace (i.e. catkin_ws):
-- $ git clone https://github.com/macs-lab/slam_gmapping.git
+- $ git clone https://github.com/ros-perception/slam_gmapping
 - $ git clone https://github.com/ros-perception/openslam_gmapping.git
 - $ cd..
 - $ catkin_make
