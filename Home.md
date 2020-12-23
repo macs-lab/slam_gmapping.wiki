@@ -16,7 +16,9 @@
 #### 4) Start Rviz (in a new tab):
 - For example: $ rviz -d $(rospack find mir_navigation)/rviz/navigation.rviz
 
-#### 5) Save map (in a new tab):
+#### 5) Move robot around until desired area is covered in Rviz
+
+#### 6) Save map (in a new tab):
 - $ rosrun map_server map_saver -f {directory path}
 
 
