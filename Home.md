@@ -13,7 +13,10 @@
 #### 3) Start gampping (in a new tab):
 - $rosrun gmapping slam_gmapping scan:=f_scan(OR b/scan)
 
-#### 4) Save map (in a new tab):
+#### 4) Start Rviz (in a new tab):
+- For example: $ rviz -d $(rospack find mir_navigation)/rviz/navigation.rviz
+
+#### 5) Save map (in a new tab):
 - $ rosrun map_server map_saver -f {directory path}
 
 
